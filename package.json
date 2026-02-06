@@ -109,7 +109,7 @@
     "typescript": "~5.2.2",
     "verdaccio": "5.25.0",
     "vitest": "2.1.8",
-    "webpack": "5.76.0",
+    "webpack": "5.104.1",
     "webpack-cli": "4.10.0",
     "yargs": "17.5.1"
   },
